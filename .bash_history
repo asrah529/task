@@ -86,3 +86,17 @@ vim index.html
 vim Dockerfile
 docker build -t movietct-image:v1 .
 docker run -d --name cont15 -p 1118:80 movietct-image:v1
+git --version
+sudo yum install git -y
+git --version
+git config --global user.name "asrahshaik"
+git config --global user.email "shaikasrah529@gmail.com"
+git init
+git add .
+git status
+git commit -m "First commit from EC2"
+git remote add origin https://github.com/asrah529/task.git
+git branch -M main
+git push -u origin main
+git branch -M main
+git push -u origin main
